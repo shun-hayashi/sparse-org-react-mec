@@ -1,4 +1,8 @@
 # Supporting data files for "Sparse Identification of Organic Reaction Mechanisms from Limited Kinetic Data"
+[![Paper](https://img.shields.io/badge/RSC%20Advances-10.1039%2FD6RA09178D-blue)](https://doi.org/10.1039/D6RA09178D)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20473335.svg)](https://doi.org/10.5281/zenodo.20473335)
+<br>cite as:
+Shun Hayashi, RSC Advances, 2026, Accepted Manuscript, https://doi.org/10.1039/D6RA09178D
 
 ## Requirements
 - python: 3.11.6
